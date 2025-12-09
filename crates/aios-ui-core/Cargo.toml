@@ -1,0 +1,9 @@
+[package]
+name = "aios-ui-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aios-theme-core = { path = "../aios-theme-core" }
+gtk4 = { version = "0.9", package = "gtk4" }
+glib = "0.20"

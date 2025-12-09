@@ -1,0 +1,10 @@
+[package]
+name = "aios-recorder"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aios-ui-core = { path = "../../crates/aios-ui-core" }
+aios-ui-widgets = { path = "../../crates/aios-ui-widgets" }
+gtk4 = { version = "0.9", package = "gtk4" }
+nix = { version = "0.29", default-features = false, features = ["signal"] }

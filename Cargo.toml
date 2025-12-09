@@ -1,0 +1,13 @@
+[workspace]
+members = [
+  "crates/aios-theme-core",
+  "crates/aios-ui-core",
+  "crates/aios-ui-widgets",
+  "crates/aios-config-core",
+  "crates/aios-audio-core",
+  "apps/aios-glass-demo",
+  "apps/aios-recorder",
+  "crates/aios-fm-core",
+  "apps/aios-files",
+]
+resolver = "2"

@@ -1,0 +1,12 @@
+[package]
+name = "aios-files"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = "0.4"
+gtk4 = { version = "0.9", package = "gtk4" }
+aios-ui-core = { path = "../../crates/aios-ui-core" }
+aios-ui-widgets = { path = "../../crates/aios-ui-widgets" }
+aios-fm-core = { path = "../../crates/aios-fm-core" }
+dirs = "5"

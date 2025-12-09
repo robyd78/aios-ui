@@ -1,0 +1,11 @@
+[package]
+name = "aios-glass-demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+aios-ui-core = { path = "../../crates/aios-ui-core" }
+gtk4 = { version = "0.9", package = "gtk4" }
+aios-ui-widgets = { path = "../../crates/aios-ui-widgets" }
+aios-config-core = { path = "../../crates/aios-config-core" }
+aios-audio-core = { path = "../../crates/aios-audio-core" }
